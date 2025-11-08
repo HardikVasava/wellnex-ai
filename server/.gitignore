@@ -1,0 +1,61 @@
+# Python bytecode files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+*.pyo
+*.sqlite3
+db.sqlite3
+media/
+
+# Environment-specific files
+.env
+*.env
+*.venv
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+
+# VS Code settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Coverage reports
+coverage/
+*.cover
+*.coverage
+*.hypothesis/
+
+# Static files (if you are using `collectstatic`)
+static/
+
+# Docker files (if applicable)
+docker-compose.override.yml
+Dockerfile
+
+# Local settings (if you're using them)
+local_settings.py
+
+# Test and development tools
+*.tox
+*.nox
+*.coverage
+*.hypothesis
+
+# Sphinx documentation
+docs/_build/
